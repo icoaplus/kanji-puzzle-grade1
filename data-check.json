@@ -1,0 +1,629 @@
+{
+  "courses": {
+    "A": [
+      {
+        "id": "a-9-1",
+        "title": "9月①",
+        "month": 9,
+        "characters": [
+          "一",
+          "九",
+          "五",
+          "三",
+          "四",
+          "七",
+          "十"
+        ],
+        "illustrations": [
+          "illustrations/74fc0002d0c036f155.webp"
+        ],
+        "unitIds": [
+          "u03"
+        ]
+      },
+      {
+        "id": "a-9-2",
+        "title": "9月②",
+        "month": 9,
+        "characters": [
+          "小",
+          "大",
+          "二",
+          "八",
+          "木",
+          "六"
+        ],
+        "illustrations": [
+          "illustrations/a84a3d1e16d0b55bcb.webp",
+          "illustrations/b493628466f07edb17.webp",
+          "illustrations/74fc0002d0c036f155.webp"
+        ],
+        "unitIds": [
+          "u01",
+          "u02",
+          "u03"
+        ]
+      },
+      {
+        "id": "a-10-1",
+        "title": "10月①",
+        "month": 10,
+        "characters": [
+          "雨",
+          "下",
+          "火",
+          "学",
+          "空",
+          "月",
+          "見",
+          "校",
+          "山"
+        ],
+        "illustrations": [
+          "illustrations/8153bf729632afc287.webp",
+          "illustrations/ffebf2f9bd6ace166d.webp",
+          "illustrations/15d5f2fa0c52bd4de2.webp"
+        ],
+        "unitIds": [
+          "l01",
+          "l03",
+          "l04"
+        ]
+      },
+      {
+        "id": "a-10-2",
+        "title": "10月②",
+        "month": 10,
+        "characters": [
+          "子",
+          "字",
+          "手",
+          "女",
+          "上",
+          "水",
+          "正",
+          "生",
+          "青"
+        ],
+        "illustrations": [
+          "illustrations/8153bf729632afc287.webp",
+          "illustrations/0b86e8c87ddbd3d439.webp",
+          "illustrations/15d5f2fa0c52bd4de2.webp"
+        ],
+        "unitIds": [
+          "l01",
+          "l02",
+          "l04"
+        ]
+      },
+      {
+        "id": "a-10-3",
+        "title": "10月③",
+        "month": 10,
+        "characters": [
+          "川",
+          "先",
+          "男",
+          "竹",
+          "天",
+          "田",
+          "日",
+          "文"
+        ],
+        "illustrations": [
+          "illustrations/8153bf729632afc287.webp",
+          "illustrations/0b86e8c87ddbd3d439.webp",
+          "illustrations/15d5f2fa0c52bd4de2.webp"
+        ],
+        "unitIds": [
+          "l01",
+          "l02",
+          "l04"
+        ]
+      },
+      {
+        "id": "a-11-1",
+        "title": "11月",
+        "month": 11,
+        "characters": [
+          "音",
+          "気",
+          "玉",
+          "糸",
+          "車",
+          "人",
+          "村",
+          "土",
+          "白",
+          "目"
+        ],
+        "illustrations": [
+          "illustrations/98a9a99d9654cdc7a9.webp",
+          "illustrations/395a8e38e2162b6eb5.webp",
+          "illustrations/ecb4c9d1c17e8bdef1.webp"
+        ],
+        "unitIds": [
+          "l05",
+          "l06",
+          "l07"
+        ]
+      },
+      {
+        "id": "a-12-1",
+        "title": "12月",
+        "month": 12,
+        "characters": [
+          "花",
+          "休",
+          "金",
+          "出",
+          "森",
+          "中",
+          "虫",
+          "町",
+          "入",
+          "本"
+        ],
+        "illustrations": [
+          "illustrations/98aa852333e9a52265.webp",
+          "illustrations/3de6ea9648a9fb2bea.webp"
+        ],
+        "unitIds": [
+          "l08",
+          "l09"
+        ]
+      },
+      {
+        "id": "a-1-1",
+        "title": "1月①",
+        "month": 1,
+        "characters": [
+          "円",
+          "王",
+          "口",
+          "耳",
+          "夕",
+          "赤"
+        ],
+        "illustrations": [
+          "illustrations/106359060cc36c83b7.webp",
+          "illustrations/50b0a8bfd4f3289203.webp"
+        ],
+        "unitIds": [
+          "l10",
+          "l11"
+        ]
+      },
+      {
+        "id": "a-1-2",
+        "title": "1月②",
+        "month": 1,
+        "characters": [
+          "千",
+          "草",
+          "年",
+          "百",
+          "名",
+          "立"
+        ],
+        "illustrations": [
+          "illustrations/106359060cc36c83b7.webp",
+          "illustrations/50b0a8bfd4f3289203.webp"
+        ],
+        "unitIds": [
+          "l10",
+          "l11"
+        ]
+      },
+      {
+        "id": "a-2-1",
+        "title": "2月",
+        "month": 2,
+        "characters": [
+          "犬",
+          "早"
+        ],
+        "illustrations": [
+          "illustrations/0443fea1eefaa41897.webp"
+        ],
+        "unitIds": [
+          "l13"
+        ]
+      },
+      {
+        "id": "a-3-1",
+        "title": "3月",
+        "month": 3,
+        "characters": [
+          "右",
+          "貝",
+          "左",
+          "石",
+          "足",
+          "力",
+          "林"
+        ],
+        "illustrations": [
+          "illustrations/f95206e8b42442e265.webp",
+          "illustrations/c80a0998566d8ac0c7.webp"
+        ],
+        "unitIds": [
+          "l12",
+          "l14"
+        ]
+      }
+    ],
+    "B": [
+      {
+        "id": "b-9-1",
+        "title": "9月①",
+        "month": 9,
+        "characters": [
+          "一",
+          "下",
+          "火",
+          "月",
+          "口",
+          "三",
+          "山",
+          "子"
+        ],
+        "illustrations": [
+          "illustrations/84cc492a89d7c5ea00.webp",
+          "illustrations/eada1fc7e02c9864b9.webp"
+        ],
+        "unitIds": [
+          "u01",
+          "u02"
+        ]
+      },
+      {
+        "id": "b-9-2",
+        "title": "9月②",
+        "month": 9,
+        "characters": [
+          "字",
+          "上",
+          "人",
+          "川",
+          "田",
+          "二",
+          "日",
+          "木"
+        ],
+        "illustrations": [
+          "illustrations/84cc492a89d7c5ea00.webp",
+          "illustrations/eada1fc7e02c9864b9.webp"
+        ],
+        "unitIds": [
+          "u01",
+          "u02"
+        ]
+      },
+      {
+        "id": "b-10-1",
+        "title": "10月①",
+        "month": 10,
+        "characters": [
+          "九",
+          "見",
+          "五",
+          "四",
+          "七",
+          "車",
+          "手",
+          "十"
+        ],
+        "illustrations": [
+          "illustrations/0f66bf3a2278e5eae3.webp",
+          "illustrations/9421853ca827600649.webp",
+          "illustrations/aeb89fb04804cf4f49.webp"
+        ],
+        "unitIds": [
+          "u03",
+          "l01",
+          "l02"
+        ]
+      },
+      {
+        "id": "b-10-2",
+        "title": "10月②",
+        "month": 10,
+        "characters": [
+          "水",
+          "大",
+          "土",
+          "白",
+          "八",
+          "文",
+          "六"
+        ],
+        "illustrations": [
+          "illustrations/0f66bf3a2278e5eae3.webp",
+          "illustrations/9421853ca827600649.webp",
+          "illustrations/aeb89fb04804cf4f49.webp"
+        ],
+        "unitIds": [
+          "u03",
+          "l01",
+          "l02"
+        ]
+      },
+      {
+        "id": "b-11-1",
+        "title": "11月①",
+        "month": 11,
+        "characters": [
+          "音",
+          "花",
+          "金",
+          "空",
+          "耳",
+          "出",
+          "正",
+          "青",
+          "千"
+        ],
+        "illustrations": [
+          "illustrations/1ccc1087f9b68bf721.webp",
+          "illustrations/c6d7ebcfab280f8dbc.webp",
+          "illustrations/4ce2ec48c63ad754e8.webp"
+        ],
+        "unitIds": [
+          "l03",
+          "l05",
+          "l06"
+        ]
+      },
+      {
+        "id": "b-11-2",
+        "title": "11月②",
+        "month": 11,
+        "characters": [
+          "早",
+          "虫",
+          "年",
+          "百",
+          "名",
+          "目",
+          "立",
+          "力"
+        ],
+        "illustrations": [
+          "illustrations/1ccc1087f9b68bf721.webp",
+          "illustrations/ff2b78b625b895889e.webp",
+          "illustrations/c6d7ebcfab280f8dbc.webp",
+          "illustrations/4ce2ec48c63ad754e8.webp"
+        ],
+        "unitIds": [
+          "l03",
+          "l04",
+          "l05",
+          "l06"
+        ]
+      },
+      {
+        "id": "b-12-1",
+        "title": "12月①",
+        "month": 12,
+        "characters": [
+          "右",
+          "雨",
+          "気",
+          "休",
+          "左",
+          "糸",
+          "小",
+          "生"
+        ],
+        "illustrations": [
+          "illustrations/73ea1a0c9bedd2993e.webp",
+          "illustrations/1befad604139556751.webp",
+          "illustrations/9e9b970039d07f6f5c.webp",
+          "illustrations/69ed83f0a4dae0358b.webp"
+        ],
+        "unitIds": [
+          "l08",
+          "l09",
+          "l10",
+          "l11"
+        ]
+      },
+      {
+        "id": "b-12-2",
+        "title": "12月②",
+        "month": 12,
+        "characters": [
+          "夕",
+          "赤",
+          "先",
+          "竹",
+          "中",
+          "天",
+          "本",
+          "林"
+        ],
+        "illustrations": [
+          "illustrations/bfbc4dd74bff519c1a.webp",
+          "illustrations/73ea1a0c9bedd2993e.webp",
+          "illustrations/1befad604139556751.webp",
+          "illustrations/69ed83f0a4dae0358b.webp"
+        ],
+        "unitIds": [
+          "l07",
+          "l08",
+          "l09",
+          "l11"
+        ]
+      },
+      {
+        "id": "b-1-1",
+        "title": "1月",
+        "month": 1,
+        "characters": [
+          "円",
+          "学",
+          "玉",
+          "校",
+          "女",
+          "草",
+          "村",
+          "男"
+        ],
+        "illustrations": [
+          "illustrations/a96391ef7013a0e262.webp",
+          "illustrations/f9f8f97f8e613f1f94.webp"
+        ],
+        "unitIds": [
+          "l12",
+          "l13"
+        ]
+      },
+      {
+        "id": "b-2-1",
+        "title": "2月",
+        "month": 2,
+        "characters": [
+          "王",
+          "貝",
+          "犬",
+          "森",
+          "石",
+          "足",
+          "町",
+          "入"
+        ],
+        "illustrations": [
+          "illustrations/88dc53dc6b75b4a02c.webp",
+          "illustrations/41987a7915ba041faf.webp"
+        ],
+        "unitIds": [
+          "l14",
+          "l15"
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "id": "part-1",
+        "title": "木・きへん",
+        "illustrations": [
+          "B001-0.webp"
+        ],
+        "characters": [
+          "校",
+          "森",
+          "村",
+          "木",
+          "本",
+          "林"
+        ]
+      },
+      {
+        "id": "part-2",
+        "title": "口・くち",
+        "illustrations": [
+          "B005-0.webp"
+        ],
+        "characters": [
+          "右",
+          "口",
+          "名"
+        ]
+      },
+      {
+        "id": "part-3",
+        "title": "人・にんべん",
+        "illustrations": [
+          "B002-0.webp"
+        ],
+        "characters": [
+          "休",
+          "人"
+        ]
+      },
+      {
+        "id": "part-4",
+        "title": "日・ひ",
+        "illustrations": [
+          "B010-0.webp"
+        ],
+        "characters": [
+          "早",
+          "日"
+        ]
+      },
+      {
+        "id": "part-5",
+        "title": "田・た",
+        "illustrations": [
+          "B021-0.webp"
+        ],
+        "characters": [
+          "男",
+          "町",
+          "田"
+        ]
+      },
+      {
+        "id": "part-6",
+        "title": "山・やま",
+        "illustrations": [
+          "B046-0.webp"
+        ],
+        "characters": [
+          "山",
+          "出"
+        ]
+      },
+      {
+        "id": "part-7",
+        "title": "水・みず",
+        "illustrations": [
+          "sanzui.webp"
+        ],
+        "characters": [
+          "水"
+        ]
+      },
+      {
+        "id": "part-8",
+        "title": "力・ちから",
+        "illustrations": [
+          "B019-0.webp"
+        ],
+        "characters": [
+          "男",
+          "力"
+        ]
+      },
+      {
+        "id": "part-9",
+        "title": "女・おんな",
+        "illustrations": [
+          "B028-0.webp"
+        ],
+        "characters": [
+          "女"
+        ]
+      }
+    ]
+  },
+  "samplePool": [
+    "一",
+    "音",
+    "気",
+    "空",
+    "校",
+    "糸",
+    "手",
+    "森",
+    "夕",
+    "先",
+    "男",
+    "田",
+    "年",
+    "本",
+    "六"
+  ]
+}
